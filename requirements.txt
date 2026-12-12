@@ -1,0 +1,13 @@
+# Python package dependencies for DBD Auto Mapper v0.2
+# Install PyTorch separately using the official PyTorch selector:
+# https://pytorch.org/get-started/locally/
+#
+# Python itself is not a pip package. Use Python 3.11 or newer.
+
+ultralytics>=8.3.0
+opencv-python>=4.9.0
+PyYAML>=6.0.1
+tqdm>=4.66.0
+numpy>=1.26.4,<2.0
+label-studio==1.15.0
+sentry-sdk<3
